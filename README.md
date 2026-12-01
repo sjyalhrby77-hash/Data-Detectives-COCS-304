@@ -1,2 +1,4 @@
-# Data-Detectives-COCS-304
- Java Lab Project
+# Data Structures Project
+
+This repository contains our group project for the Data Structures course.
+
